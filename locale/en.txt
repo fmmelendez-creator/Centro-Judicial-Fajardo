@@ -1,0 +1,31 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_66BF3BFD_7221_D220_41BC_0B2313401A81.label = 1 Entrada Principal 
+panorama_61BC457E_7221_B620_41DB_597A79C24FB2.label = 2 Vestíbulo 
+panorama_6182AEC0_7221_B260_41C7_39408AF1A461.label = 3 2ndo piso 
+panorama_618356B1_7220_5220_41D0_4AD240B07831.label = 4 pasillo biblioteca 2ndo piso
+panorama_61833EA0_7220_5220_41B2_8552ADCDDCCA.label = 5 Entrada Principal
+panorama_61833670_7220_7220_41D7_9A064C4A7D6E.label = 6 Sala Estudio y Counter
+panorama_61834E61_7220_7220_41AD_9F5A044AC352.label = 7 Circulación 
+
+## Skin
+
+### Image
+Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19.url = skin/Image_0435F73B_2D0F_4BF4_4181_65F86A8DAC19_en.jpg
+
+### Label
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83.text = Biblioteca  Centro Judicial 
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8.text = Fajardo
+
+### Multiline Text
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Centro Judicial Fajardo 
